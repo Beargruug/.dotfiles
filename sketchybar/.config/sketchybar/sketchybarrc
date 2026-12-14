@@ -21,6 +21,7 @@ sketchybar --default "${default[@]}"
 source "$ITEM_DIR/apple.sh"
 source "$ITEM_DIR/aerospace_workspace_change.sh"
 # right items
+source "$ITEM_DIR/mic.sh"
 source "$ITEM_DIR/slack.sh"
 source "$ITEM_DIR/clock.sh"
 
